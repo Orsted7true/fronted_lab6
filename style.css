@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    text-align: center;
+}
+
+button {
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+#users {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card {
+    width: 180px;
+    background-color: #444;
+    color: white;
+    text-align: left;
+    padding-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+}
+
+.card p {
+    margin: 8px 10px;
+    font-size: 14px;
+}
